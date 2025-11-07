@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Priyanshu Gupta — Portfolio</title>
+  <meta name="description" content="Portfolio of Priyanshu Gupta — BCA student, frontend developer (HTML/CSS/JS), SQL & data visualization." />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand">
+        <span class="logo">PR</span>
+        <span class="brand-text">Priyanshu</span>
+      </div>
+
+      <nav class="main-nav" id="mainNav">
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#contact" class="nav-link">Contact</a>
+        <a class="cv-link" href="assets/Priyanshu-Gupta-Resume.pdf" download>Download CV</a>
+      </nav>
+
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">
+        ☰
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="home" class="hero">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <h1 class="name">Priyanshu Gupta</h1>
+          <p class="subtitle">BCA Student · Frontend Developer · SQL & Data Visualization</p>
+
+          <p class="hero-lead">
+            I build clean, maintainable web frontends and manage relational data.
+            Experienced with HTML, CSS, JavaScript, SQL, Power BI and data visualization.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">See Projects</a>
+            <a href="mailto:guptaprinyanshu@gmail.com" class="btn btn-ghost">Contact Me</a>
+          </div>
+
+          <ul class="quick-facts">
+            <li><strong>Phone:</strong> <a href="tel:+918423670732">+91 8423670732</a></li>
+            <li><strong>Email:</strong> <a href="mailto:guptaprinyanshu@gmail.com">guptaprinyanshu@gmail.com</a></li>
+            <li><strong>Location:</strong> Bakhira, Sant Kabir Nagar, Uttar Pradesh</li>
+            <li><strong>DOB:</strong> 01/06/2005</li>
+          </ul>
+        </div>
+
+        <div class="hero-photo">
+          <!-- Replace path if necessary; this references the uploaded image -->
+          <img src="assets/IMG-20241218-WA0001.jpg" alt="Priyanshu Gupta portrait" loading="lazy" />
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS (Netflix-style horizontal rows) -->
+    <section id="projects" class="section projects">
+      <div class="section-header">
+        <h2>Featured Projects</h2>
+      </div>
+
+      <!-- Row 1: Academic Projects -->
+      <div class="row">
+        <button class="row-btn left" data-target="row-academic" aria-label="Scroll left">◀</button>
+
+        <div class="row-cards" id="row-academic">
+          <!-- Card 1 -->
+          <article class="card">
+            <div class="poster" style="background-image:url('assets/poster-sql.jpg');">
+              <!-- fallback background; will show grayscale if not available -->
+              <div class="poster-overlay">Database Management System</div>
+            </div>
+            <div class="card-body">
+              <h3>Database Management System</h3>
+              <p>Designed and maintained SQL databases (MySQL/Postgres) for academic datasets — schema design and queries.</p>
+              <div class="tags"><span>SQL</span> <span>MySQL</span> <span>Database</span></div>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="card">
+            <div class="poster" style="background-image:url('assets/poster-web.jpg');">
+              <div class="poster-overlay">Web Data Entry App</div>
+            </div>
+            <div class="card-body">
+              <h3>Web Data Entry Application</h3>
+              <p>Frontend built with HTML/CSS/JS. Form validation, basic analytics and data exporting for reporting.</p>
+              <div class="tags"><span>HTML</span> <span>CSS</span> <span>JavaScript</span></div>
+            </div>
+          </article>
+
+          <!-- You can add more cards here -->
+        </div>
+
+        <button class="row-btn right" data-target="row-academic" aria-label="Scroll right">▶</button>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section about">
+      <div class="section-inner">
+        <h2>About</h2>
+        <p>
+          I am a motivated developer currently pursuing Bachelor of Computer Applications (BCA) at JS University (2025). My strengths include an analytical mindset, attention to detail, quick learning, and teamwork.
+        </p>
+
+        <div class="two-col">
+          <div>
+            <h3>Skills</h3>
+            <ul class="bullets">
+              <li>HTML, CSS, JavaScript (frontend development)</li>
+              <li>SQL — database querying & management (MySQL, PostgreSQL basics)</li>
+              <li>Data visualization and dashboards (Power BI)</li>
+              <li>Problem-solving & logical analysis</li>
+            </ul>
+          </div>
+
+          <div>
+            <h3>Tools</h3>
+            <ul class="bullets">
+              <li>Microsoft Excel (data cleaning & analytics)</li>
+              <li>Power BI (reporting & visualization)</li>
+              <li>MySQL / PostgreSQL basics</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="section education">
+      <div class="section-inner">
+        <h2>Education</h2>
+        <div class="education-grid">
+          <div class="edu-card">
+            <h4>Bachelor of Computer Applications (BCA)</h4>
+            <p>JS University — 2025</p>
+          </div>
+          <div class="edu-card">
+            <h4>12th (UP Board)</h4>
+            <p>BMGNIC — 2022</p>
+          </div>
+          <div class="edu-card">
+            <h4>10th (UP Board)</h4>
+            <p>BMGNIC — 2020</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact">
+      <div class="section-inner">
+        <h2>Contact</h2>
+        <div class="contact-grid">
+          <div class="contact-card">
+            <h4>Get in touch</h4>
+            <p><strong>Phone:</strong> <a href="tel:+918423670732">+91 8423670732</a></p>
+            <p><strong>Email:</strong> <a href="mailto:guptaprinyanshu@gmail.com">guptaprinyanshu@gmail.com</a></p>
+            <p><strong>Address:</strong> Bakhira, Sant Kabir Nagar, Uttar Pradesh, India</p>
+          </div>
+
+          <div class="contact-card form-card">
+            <h4>Send a message</h4>
+            <form id="contactForm">
+              <label>
+                Your email
+                <input type="email" name="email" placeholder="you@example.com" required />
+              </label>
+              <label>
+                Message
+                <textarea name="message" rows="5" placeholder="Hi Priyanshu..." required></textarea>
+              </label>
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary">Send</button>
+                <a class="btn btn-ghost" href="mailto:guptaprinyanshu@gmail.com">Or email directly</a>
+              </div>
+            </form>
+            <p class="muted">Note: This demo form opens your email client — it does not send messages by itself.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <small>© <span id="year"></span> Priyanshu Gupta — Built with HTML, CSS & JavaScript</small>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
